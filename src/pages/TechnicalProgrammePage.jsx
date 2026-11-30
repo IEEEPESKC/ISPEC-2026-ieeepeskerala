@@ -219,12 +219,12 @@ const trackDetailData = {
                 venue: 'Aryabhata Hall (B 303)',
                 theme: 'Solar PV Systems & Monitoring',
                 papers: [
-                    { time: '01:00 PM – 01:13 PM', id: '16', title: 'IoT-Based Dual-Axis Solar Tracker for Voltage Stability', authors: 'Rakshitha S, Harshitha S, Shreevarshini S D, Jayeswar T P, R Jayabarathi' },
-                    { time: '01:13 PM – 01:26 PM', id: '306', title: 'IoT-Enabled Dual-Axis Solar Tracking System with Cloud-Pause Algorithm and Integrated Battery Charging Using ESP32 and INA219', authors: 'Pawan D Sencha, Manu K, Anav Honymon, Resmi R' },
-                    { time: '01:26 PM – 01:39 PM', id: '504', title: 'AI-Enhanced Solar Power Monitoring System for Homes', authors: 'Aravind Boda, Esther Gurram, Santosha Kumar A' },
-                    { time: '01:39 PM – 01:52 PM', id: '539', title: 'Comparative Study of MPPT Algorithms for Photovoltaic Power Generation', authors: 'Sudheer S, Dileeplal J' },
-                    { time: '01:52 PM – 02:05 PM', id: '196', title: 'Development of a Solar Powered Smart Bottle Vending and Reverse Vending System using AI-Based Bottle Identification', authors: 'Harinandana J, Aswin M, Vaishnav B. Ajith, Anand N, Vivek A, Abhilash Suryan R' },
-                    { time: '02:05 PM – 02:18 PM', id: '415', title: 'DESIGN OF A GRID SUPPORTED RENEWABLE ENERGY MICROGRID USING SIMULINK AND APPLICATION OF CUCKOO SEARCH ALGORITHM IN IT', authors: 'Sreekala V, Akhil S. Karun' },
+                    { time: '01:00 PM – 01:13 PM', id: '16', title: 'IoT-Based Dual-Axis Solar Tracker for Voltage Stability', authors: 'Rakshitha S, Harshitha S, Shreevarshini S D, Jayeswar T P, R Jayabarathi' , presentingAuthor: 'Rakshitha S' },
+                    { time: '01:13 PM – 01:26 PM', id: '306', title: 'IoT-Enabled Dual-Axis Solar Tracking System with Cloud-Pause Algorithm and Integrated Battery Charging Using ESP32 and INA219', authors: 'Pawan D Sencha, Manu K, Anav Honymon, Resmi R' , presentingAuthor: 'Manu K' },
+                    { time: '01:26 PM – 01:39 PM', id: '504', title: 'AI-Enhanced Solar Power Monitoring System for Homes', authors: 'Aravind Boda, Esther Gurram, Santosha Kumar A' , presentingAuthor: 'Aravind Boda' },
+                    { time: '01:39 PM – 01:52 PM', id: '539', title: 'Comparative Study of MPPT Algorithms for Photovoltaic Power Generation', authors: 'Sudheer S, Dileeplal J' , presentingAuthor: 'Sudheer S' },
+                    { time: '01:52 PM – 02:05 PM', id: '196', title: 'Development of a Solar Powered Smart Bottle Vending and Reverse Vending System using AI-Based Bottle Identification', authors: 'Harinandana J, Aswin M, Vaishnav B. Ajith, Anand N, Vivek A, Abhilash Suryan R' , presentingAuthor: 'Harinandana J' },
+                    { time: '02:05 PM – 02:18 PM', id: '415', title: 'DESIGN OF A GRID SUPPORTED RENEWABLE ENERGY MICROGRID USING SIMULINK AND APPLICATION OF CUCKOO SEARCH ALGORITHM IN IT', authors: 'Sreekala V, Akhil S. Karun' , presentingAuthor: 'Sreekala V' },
                 ],
             },
             {
@@ -232,12 +232,12 @@ const trackDetailData = {
                 venue: 'Shannon Hall (B104)',
                 theme: 'PV Analytics, Forecasting & AI for Solar',
                 papers: [
-                    { time: '01:00 PM – 01:13 PM', id: '406', title: 'Controlled Benchmarking of Deep Architectures and Class-Weighting Strategies for Photovoltaic Electroluminescence Defect Segmentation', authors: 'Manu Prakash Maurya, Priyanka Kajal, Satvasheel Powar, Atul Dhar, André Augusto' },
-                    { time: '01:13 PM – 01:26 PM', id: '421', title: 'Two-Stage Deep Learning for PV Cell Localization and Defect Triage from Electroluminescence Images', authors: 'Manu Prakash Maurya, Rajwardhan Bhandigare, Satvasheel Powar, Atul Dhar, André Augusto' },
-                    { time: '01:26 PM – 01:39 PM', id: '537', title: 'A Multi-Horizon Framework for Power Forecasting by Integrating Satellite Nowcasting and Numerical Weather Prediction at a Utility-Scale Solar Park', authors: 'Abhishek Yadav, Archana Yadav, Saurabh Kapil' },
-                    { time: '01:39 PM – 01:52 PM', id: '319', title: 'Integrated Computational Platform for Techno-Sustainable Design Optimization of Bifacial PV Systems', authors: 'Astitva Kumar, Ayushi Srivastava, Pratyai Chakrabarty, Aman Aman, Aditya Garg, Ashish Upadhyay' },
-                    { time: '01:52 PM – 02:05 PM', id: '318', title: 'Optimal Sizing of a PV System in an Isolated DC Nanogrid Using a Digital Twin', authors: 'Yashwant Rana, K Kathambari, B Smitha Evelin Zoraida, S Arul Daniel' },
-                    { time: '02:05 PM – 02:18 PM', id: '357', title: 'Probabilistic Assessment of PV Hosting Capacity under Uncertainty in Urban Distribution Feeders', authors: 'Pramod Sendanayake' },
+                    { time: '01:00 PM – 01:13 PM', id: '406', title: 'Controlled Benchmarking of Deep Architectures and Class-Weighting Strategies for Photovoltaic Electroluminescence Defect Segmentation', authors: 'Manu Prakash Maurya, Priyanka Kajal, Satvasheel Powar, Atul Dhar, André Augusto' , presentingAuthor: 'Manu Prakash Maurya' },
+                    { time: '01:13 PM – 01:26 PM', id: '421', title: 'Two-Stage Deep Learning for PV Cell Localization and Defect Triage from Electroluminescence Images', authors: 'Manu Prakash Maurya, Rajwardhan Bhandigare, Satvasheel Powar, Atul Dhar, André Augusto' , presentingAuthor: 'Manu Prakash Maurya' },
+                    { time: '01:26 PM – 01:39 PM', id: '537', title: 'A Multi-Horizon Framework for Power Forecasting by Integrating Satellite Nowcasting and Numerical Weather Prediction at a Utility-Scale Solar Park', authors: 'Abhishek Yadav, Archana Yadav, Saurabh Kapil' , presentingAuthor: 'Abhishek Yadav' },
+                    { time: '01:39 PM – 01:52 PM', id: '319', title: 'Integrated Computational Platform for Techno-Sustainable Design Optimization of Bifacial PV Systems', authors: 'Astitva Kumar, Ayushi Srivastava, Pratyai Chakrabarty, Aman Aman, Aditya Garg, Ashish Upadhyay' , presentingAuthor: 'Astitva Kumar / Ayushi Srivastava' },
+                    { time: '01:52 PM – 02:05 PM', id: '318', title: 'Optimal Sizing of a PV System in an Isolated DC Nanogrid Using a Digital Twin', authors: 'Yashwant Rana, K Kathambari, B Smitha Evelin Zoraida, S Arul Daniel' , presentingAuthor: 'Yashwant Rana' },
+                    { time: '02:05 PM – 02:18 PM', id: '357', title: 'Probabilistic Assessment of PV Hosting Capacity under Uncertainty in Urban Distribution Feeders', authors: 'Pramod Sendanayake' , presentingAuthor: 'Pramod Sendanayake' },
                 ],
             },
             {
@@ -245,13 +245,13 @@ const trackDetailData = {
                 venue: 'Senatus Hall (A 204)',
                 theme: 'Microgrids, Hybrid Renewables & Energy Markets',
                 papers: [
-                    { time: '01:00 PM – 01:13 PM', id: '379', title: 'Optimizing Riverine Hybrid Renewable Energy for Power Quality', authors: 'G BALRAM GYADARI, Sravan Kumar Purella, Nagendra Singh, Chandra Rakhee B, Sunanda S, Natarajan K' },
-                    { time: '01:13 PM – 01:26 PM', id: '510', title: 'Load-Flow and Preliminary Dynamic Assessment of a Low-Voltage Prosumer Microgrid with a Shared Solar Collector Bus', authors: 'Rejish Babu, Sheryl Arulini A, Shalu George K' },
-                    { time: '01:26 PM – 01:39 PM', id: '244', title: 'Temporal Analysis of Wind Direction Patterns in India: A Multi-Year Perspective', authors: 'Pramod N E, Satheesh Kumar K' },
-                    { time: '01:39 PM – 01:52 PM', id: '36', title: 'Market Analytics and Policy Pathways in India’s Green Day Ahead Market: A Data-Driven Study', authors: 'Nandan Rajesh, Gopi Krishna K, Harikrishnan Miraj Chathankandath, Sayooj Ramachandran, Anu Kumar, Maya P' },
-                    { time: '01:52 PM – 02:05 PM', id: '174', title: 'Short Term Resource Adequacy Assessment and Procurement Planning Under Renewable Integration', authors: 'Jayeshkumar Priolkar' },
-                    { time: '02:05 PM – 02:18 PM', id: '358', title: 'AI DRIVEN IOT AND BLOCKCHAIN BASED PEER TO PEER SOLAR ENERGY TRADING USING Q-LEARNING AND DYNAMIC PRICING', authors: 'Manoj B, Bharani M, Joseph Athisayaraj S, Saravana Prabhu D' },
-                    { time: '02:18 PM – 02:31 PM', id: '628', title: 'Thermodynamic and Environmental Performance Investigation of Hydrogen Fuel Flexibility in an Integrated Hybrid Power System', authors: 'Sk Arafat Zaman, Fahad M. Alzahrani' },
+                    { time: '01:00 PM – 01:13 PM', id: '379', title: 'Optimizing Riverine Hybrid Renewable Energy for Power Quality', authors: 'G BALRAM GYADARI, Sravan Kumar Purella, Nagendra Singh, Chandra Rakhee B, Sunanda S, Natarajan K' , presentingAuthor: 'G Balram Gyadari' },
+                    { time: '01:13 PM – 01:26 PM', id: '510', title: 'Load-Flow and Preliminary Dynamic Assessment of a Low-Voltage Prosumer Microgrid with a Shared Solar Collector Bus', authors: 'Rejish Babu, Sheryl Arulini A, Shalu George K' , presentingAuthor: 'Rejish Babu' },
+                    { time: '01:26 PM – 01:39 PM', id: '244', title: 'Temporal Analysis of Wind Direction Patterns in India: A Multi-Year Perspective', authors: 'Pramod N E, Satheesh Kumar K' , presentingAuthor: 'Pramod N E' },
+                    { time: '01:39 PM – 01:52 PM', id: '36', title: 'Market Analytics and Policy Pathways in India’s Green Day Ahead Market: A Data-Driven Study', authors: 'Nandan Rajesh, Gopi Krishna K, Harikrishnan Miraj Chathankandath, Sayooj Ramachandran, Anu Kumar, Maya P' , presentingAuthor: 'Anu Kumar' },
+                    { time: '01:52 PM – 02:05 PM', id: '174', title: 'Short Term Resource Adequacy Assessment and Procurement Planning Under Renewable Integration', authors: 'Jayeshkumar Priolkar' , presentingAuthor: 'Aakash Chaudhary' },
+                    { time: '02:05 PM – 02:18 PM', id: '358', title: 'AI DRIVEN IOT AND BLOCKCHAIN BASED PEER TO PEER SOLAR ENERGY TRADING USING Q-LEARNING AND DYNAMIC PRICING', authors: 'Manoj B, Bharani M, Joseph Athisayaraj S, Saravana Prabhu D' , presentingAuthor: 'Manoj B' },
+                    { time: '02:18 PM – 02:31 PM', id: '628', title: 'Thermodynamic and Environmental Performance Investigation of Hydrogen Fuel Flexibility in an Integrated Hybrid Power System', authors: 'Sk Arafat Zaman, Fahad M. Alzahrani' , presentingAuthor: 'Sk Arafat Zaman' },
                 ],
             },
             {
@@ -259,12 +259,12 @@ const trackDetailData = {
                 venue: 'Faraday Hall (B04)',
                 theme: 'Battery Health, Diagnostics & Management',
                 papers: [
-                    { time: '01:00 PM – 01:13 PM', id: '417', title: 'Early Detection of Thermal Stress in Lithium-Ion Cells Using the Rate of Temperature Rise', authors: 'Ilango Karuppasamy, Thirupugazhl SD, Bhavyaa M' },
-                    { time: '01:13 PM – 01:26 PM', id: '305', title: 'Simplified Multiphysics Modelling of Battery Heating Coils for Cold-Climate', authors: 'Chetan Mahawar, Dharanivendhan T' },
-                    { time: '01:26 PM – 01:39 PM', id: '403', title: 'A Federated Learning Approach to Electric Vehicle Battery Remaining Useful Life Prediction with Explainable Artificial Intelligence', authors: 'Tejaswini Garlapati, Iswarya Kannoth Veetil' },
-                    { time: '01:39 PM – 01:52 PM', id: '536', title: 'A Hybrid Coulomb Counting and LSTM Framework for Residual-Error Correction in Lithium-Ion Battery State-of-Charge Estimation.', authors: 'SajiJustus Justus, Baburaj P' },
-                    { time: '01:52 PM – 02:05 PM', id: '662', title: 'Design and Implementation of a Smart Adaptive Active Cell Balancing System for Lithium-Ion Battery Packs', authors: 'Sridharan S, Nancy Princes Stanley, Prangaya C' },
-                    { time: '02:05 PM – 02:18 PM', id: '771', title: 'Charging Time Based Battery Health Estimation and Uncertainty Aware Remaining Useful Life Prediction', authors: 'Aditi Hirkude, Mahek Bhandari, Eslavath Sai Saranya, Mahi Teja Talluri, Amol D Rahulkar' },
+                    { time: '01:00 PM – 01:13 PM', id: '417', title: 'Early Detection of Thermal Stress in Lithium-Ion Cells Using the Rate of Temperature Rise', authors: 'Ilango Karuppasamy, Thirupugazhl SD, Bhavyaa M' , presentingAuthor: 'Thirupugazhl SD' },
+                    { time: '01:13 PM – 01:26 PM', id: '305', title: 'Simplified Multiphysics Modelling of Battery Heating Coils for Cold-Climate', authors: 'Chetan Mahawar, Dharanivendhan T' , presentingAuthor: 'Chetan Mahawar' },
+                    { time: '01:26 PM – 01:39 PM', id: '403', title: 'A Federated Learning Approach to Electric Vehicle Battery Remaining Useful Life Prediction with Explainable Artificial Intelligence', authors: 'Tejaswini Garlapati, Iswarya Kannoth Veetil' , presentingAuthor: 'Tejaswini Garlapati' },
+                    { time: '01:39 PM – 01:52 PM', id: '536', title: 'A Hybrid Coulomb Counting and LSTM Framework for Residual-Error Correction in Lithium-Ion Battery State-of-Charge Estimation.', authors: 'SajiJustus Justus, Baburaj P' , presentingAuthor: 'Saji Justus' },
+                    { time: '01:52 PM – 02:05 PM', id: '662', title: 'Design and Implementation of a Smart Adaptive Active Cell Balancing System for Lithium-Ion Battery Packs', authors: 'Sridharan S, Nancy Princes Stanley, Prangaya C' , presentingAuthor: 'Nancy Princes Stanley' },
+                    { time: '02:05 PM – 02:18 PM', id: '771', title: 'Charging Time Based Battery Health Estimation and Uncertainty Aware Remaining Useful Life Prediction', authors: 'Aditi Hirkude, Mahek Bhandari, Eslavath Sai Saranya, Mahi Teja Talluri, Amol D Rahulkar' , presentingAuthor: 'Mahi Teja Talluri' },
                 ],
             },
             {
@@ -272,11 +272,11 @@ const trackDetailData = {
                 venue: 'PG Software Lab (B308)',
                 theme: 'Electric Drives & EV Energy Management',
                 papers: [
-                    { time: '01:00 PM – 01:13 PM', id: '231', title: 'Hybrid MPCC-Fuzzy Control Strategy for High-Performance PMSM Drives in Three-Phase VSI Systems', authors: 'Manu Neethi Chozhan A M, Prabhanjhan S B, RESMI R' },
-                    { time: '01:13 PM – 01:26 PM', id: '234', title: 'Comprehensive study of the Silicon Carbide (SiC) high density traction inverter Field-Oriented Control (FOC) for a Permanent Magnet Synchronous Motor (PMSM)', authors: 'Preethi S, J Ramprabhakar' },
-                    { time: '01:26 PM – 01:39 PM', id: '770', title: 'Simulation of MTPA and Field Weakening Control for PMSM Drive for High Speed Applications', authors: 'Deepshiga M, Gopika Gokul, Namitha C Jayan, Ritu Nandana M Nair, RESMI R' },
-                    { time: '01:39 PM – 01:52 PM', id: '209', title: 'EV-BASED SMART ENERGY MANAGEMENT FOR PEAK LOAD REDUCTION', authors: 'Saurav Krishnaprasad, Anto Joseph, Swaroop S S, Horizon A R, Sijo George, Sreena Sreekumar' },
-                    { time: '01:52 PM – 02:05 PM', id: '339', title: 'Real-Time Edge AI and Digital Twin Framework for Intelligent Street Lighting and EV Charging Energy Management in Sustainable Smart Cities', authors: 'BALAMURUGAN E, KARTHIKA M, RAMASAMI S, PRIYADHARSHINI S, PAVITHRA G, NANTHINI M' },
+                    { time: '01:00 PM – 01:13 PM', id: '231', title: 'Hybrid MPCC-Fuzzy Control Strategy for High-Performance PMSM Drives in Three-Phase VSI Systems', authors: 'Manu Neethi Chozhan A M, Prabhanjhan S B, RESMI R' , presentingAuthor: 'Manu Neethi Chozhan A M' },
+                    { time: '01:13 PM – 01:26 PM', id: '234', title: 'Comprehensive study of the Silicon Carbide (SiC) high density traction inverter Field-Oriented Control (FOC) for a Permanent Magnet Synchronous Motor (PMSM)', authors: 'Preethi S, J Ramprabhakar' , presentingAuthor: 'Preethi S' },
+                    { time: '01:26 PM – 01:39 PM', id: '770', title: 'Simulation of MTPA and Field Weakening Control for PMSM Drive for High Speed Applications', authors: 'Deepshiga M, Gopika Gokul, Namitha C Jayan, Ritu Nandana M Nair, RESMI R' , presentingAuthor: 'Deepshiga M' },
+                    { time: '01:39 PM – 01:52 PM', id: '209', title: 'EV-BASED SMART ENERGY MANAGEMENT FOR PEAK LOAD REDUCTION', authors: 'Saurav Krishnaprasad, Anto Joseph, Swaroop S S, Horizon A R, Sijo George, Sreena Sreekumar' , presentingAuthor: 'Anto Joseph' },
+                    { time: '01:52 PM – 02:05 PM', id: '339', title: 'Real-Time Edge AI and Digital Twin Framework for Intelligent Street Lighting and EV Charging Energy Management in Sustainable Smart Cities', authors: 'BALAMURUGAN E, KARTHIKA M, RAMASAMI S, PRIYADHARSHINI S, PAVITHRA G, NANTHINI M' , presentingAuthor: 'Balamurugan E' },
                 ],
             },
             {
@@ -284,12 +284,12 @@ const trackDetailData = {
                 venue: 'Software Lab 4 (B 316)',
                 theme: 'Power Converters & Hardware Implementation',
                 papers: [
-                    { time: '01:00 PM – 01:13 PM', id: '660', title: 'Integrated Design, Fabrication, and Real-Time Implementation of Space Vector Modulated Field-Oriented Control for Permanent Magnet Synchronous Motor Drives', authors: 'Kumaravel S, Keshav Menon, Justin Yesudas, Athiradh Sudeesh, Bharadwaj V. P.' },
-                    { time: '01:13 PM – 01:26 PM', id: '769', title: 'A Modified Dual Input SEPIC Converter using Switched Inductors for Hybrid Energy Applications', authors: 'Jeanmary Jose, Sivaprasad Athikkal, Kumaravel Sundaramoorthy' },
-                    { time: '01:26 PM – 01:39 PM', id: '719', title: 'A Numerical Simulation-based Performance Analysis of Low Pass Filter Control and PI-cascaded control strategies for a 7 kW Commercial Battery Vehicle under Randomized Driving Cycles', authors: 'Phani Bankupalli, Inavelli Chandramouli' },
-                    { time: '01:39 PM – 01:52 PM', id: '748', title: 'DC-DC Converter fed Class-D Sonar Power Amplifier for Underwater Acoustic Experiments', authors: 'Harshita V P, Panchalai V N, Parvathy S.' },
-                    { time: '01:52 PM – 02:05 PM', id: '420', title: 'Hardware Implementation of Closed-Loop DC-DC Boost Converter', authors: 'PAUL JOHN, Mukti Barai' },
-                    { time: '02:05 PM – 02:18 PM', id: '562', title: 'Converter-Less Battery Interconnection Using Relay Coordination and Intelligent Control for Modular LVDC Hotel Loads in Electric Houseboats', authors: 'Dhanesh Raghavan, R M shereef' },
+                    { time: '01:00 PM – 01:13 PM', id: '660', title: 'Integrated Design, Fabrication, and Real-Time Implementation of Space Vector Modulated Field-Oriented Control for Permanent Magnet Synchronous Motor Drives', authors: 'Kumaravel S, Keshav Menon, Justin Yesudas, Athiradh Sudeesh, Bharadwaj V. P.', presentingAuthor: 'Kumaravel S' },
+                    { time: '01:13 PM – 01:26 PM', id: '769', title: 'A Modified Dual Input SEPIC Converter using Switched Inductors for Hybrid Energy Applications', authors: 'Jeanmary Jose, Sivaprasad Athikkal, Kumaravel Sundaramoorthy' , presentingAuthor: 'Jeanmary Jose' },
+                    { time: '01:26 PM – 01:39 PM', id: '719', title: 'A Numerical Simulation-based Performance Analysis of Low Pass Filter Control and PI-cascaded control strategies for a 7 kW Commercial Battery Vehicle under Randomized Driving Cycles', authors: 'Phani Bankupalli, Inavelli Chandramouli' , presentingAuthor: 'Phani Bankupalli' },
+                    { time: '01:39 PM – 01:52 PM', id: '748', title: 'DC-DC Converter fed Class-D Sonar Power Amplifier for Underwater Acoustic Experiments', authors: 'Harshita V P, Panchalai V N, Parvathy S.' , presentingAuthor: 'Harshita V P' },
+                    { time: '01:52 PM – 02:05 PM', id: '420', title: 'Hardware Implementation of Closed-Loop DC-DC Boost Converter', authors: 'PAUL JOHN, Mukti Barai' , presentingAuthor: 'Paul John' },
+                    { time: '02:05 PM – 02:18 PM', id: '562', title: 'Converter-Less Battery Interconnection Using Relay Coordination and Intelligent Control for Modular LVDC Hotel Loads in Electric Houseboats', authors: 'Dhanesh Raghavan, R M shereef' , presentingAuthor: 'Dhanesh Raghavan' },
                 ],
             },
             {
@@ -297,18 +297,18 @@ const trackDetailData = {
                 venue: 'Department Computing Facility (B116)',
                 theme: 'Online Session I',
                 papers: [
-                    { time: '01:00 PM – 01:13 PM', id: '195', title: 'Optimal Energy Management of a PV–Battery Community Microgrid with Green Hydrogen Production Using Marine Predators Algorithm', authors: 'Dr Sheik Mohammed, Gobbi Ramasamy, Teh Chin Hui, Sri. Revathi B, Rahul Satheesh' },
-                    { time: '01:13 PM – 01:26 PM', id: '514', title: 'Techno-Economic Optimization of Second-Life NMC Battery Energy Storage Systems Using Dataset-Derived Degradation Model', authors: 'Ishaan Garg' },
-                    { time: '01:26 PM – 01:39 PM', id: '493', title: 'Smart Grid Driven Energy Management for Electric Vehicles – A Review on Challenges and Future Prospects', authors: 'M VINAY KUMAR, S Nagaraju, CH AMRUTHA, K Aishwarya, B Sumanth, G Anand' },
-                    { time: '01:39 PM – 01:52 PM', id: '540', title: 'Adaptive Electric Vehicle Safety System with Intelligent Driver Assistance and Battery Monitoring', authors: 'Hemamalini V, Dhatchayani N, Selvi T, Pooja Sri A, Manikandan J, Hemalatha S' },
-                    { time: '01:52 PM – 02:05 PM', id: '143', title: 'Performance Evaluation and Fault Analysis of PMSM-Based Electric Power Steering System Under Varying Road Conditions', authors: 'Lalitha Saranya Pathi, Sowmya Chalapala, Umashankar Subramaniam' },
-                    { time: '02:05 PM – 02:18 PM', id: '524', title: 'Machine Learning-Based Predictive Condition Monitoring of a DC Geared Motor', authors: 'Sheeba G, Akash S, Arun D, Israel M, Rameshkumar A, Jasmin M' },
-                    { time: '02:18 PM – 02:31 PM', id: '163', title: 'Development and testing of a paint for passive cooling of buildings', authors: 'Abhinav Sobti' },
-                    { time: '02:31 PM – 02:44 PM', id: '150', title: 'From Vernacular to Appropriate Technology: A Case Study of Sustainable Construction in Vidarbha', authors: 'Pradnyawant Gote, Tarika Dagadkar, Sachin Dagadkar, Anannya Dagadkar' },
-                    { time: '02:44 PM – 02:57 PM', id: '37', title: 'Adaptive Grid-Attention Encoder: Real-Time Semantic Segmentation for Heterogeneous Floating Debris in Autonomous Water Surface Robots', authors: 'Rohan Shinde, Sai Shinde, Aishwarya Kshirsagar, Vihar Bhaidkar, Omkar Tamke' },
-                    { time: '02:57 PM – 03:10 PM', id: '535', title: 'Multi-Agent System with Knowledge-Grounded Validation for Power Equipment Ledger Maintenance', authors: 'JiangYu Yan, Hong Wang' },
-                    { time: '03:10 PM – 03:23 PM', id: '277', title: 'Graph Theory-Based Optimal Relay Coordination in Mesh Distribution Networks', authors: 'Aarya Premkumar, Angel TS, Sreelekshmi RS, Anand Kaippallil, Anupam Krishna, Aswin K Raj' },
-                    { time: '03:23 PM – 03:36 PM', id: '697', title: 'AI-Based Smart Traffic Management System Using YOLOv8, ByteTrack, and Multi-Factor Traffic Priority Score (MTPS) for Adaptive Traffic Signal Control', authors: 'Vijayalakshmi T, Taasha Trinita V, Jenifer A, Revathi M' },
+                    { time: '01:00 PM – 01:13 PM', id: '195', title: 'Optimal Energy Management of a PV–Battery Community Microgrid with Green Hydrogen Production Using Marine Predators Algorithm', authors: 'Dr Sheik Mohammed, Gobbi Ramasamy, Teh Chin Hui, Sri. Revathi B, Rahul Satheesh' , presentingAuthor: 'Dr Sheik Mohammed' },
+                    { time: '01:13 PM – 01:26 PM', id: '514', title: 'Techno-Economic Optimization of Second-Life NMC Battery Energy Storage Systems Using Dataset-Derived Degradation Model', authors: 'Ishaan Garg' , presentingAuthor: 'Ishaan Garg' },
+                    { time: '01:26 PM – 01:39 PM', id: '493', title: 'Smart Grid Driven Energy Management for Electric Vehicles – A Review on Challenges and Future Prospects', authors: 'M VINAY KUMAR, S Nagaraju, CH AMRUTHA, K Aishwarya, B Sumanth, G Anand' , presentingAuthor: 'M Vinay Kumar' },
+                    { time: '01:39 PM – 01:52 PM', id: '540', title: 'Adaptive Electric Vehicle Safety System with Intelligent Driver Assistance and Battery Monitoring', authors: 'Hemamalini V, Dhatchayani N, Selvi T, Pooja Sri A, Manikandan J, Hemalatha S' , presentingAuthor: 'Pooja Sri A' },
+                    { time: '01:52 PM – 02:05 PM', id: '143', title: 'Performance Evaluation and Fault Analysis of PMSM-Based Electric Power Steering System Under Varying Road Conditions', authors: 'Lalitha Saranya Pathi, Sowmya Chalapala, Umashankar Subramaniam' , presentingAuthor: 'Lalitha Saranya Pathi' },
+                    { time: '02:05 PM – 02:18 PM', id: '524', title: 'Machine Learning-Based Predictive Condition Monitoring of a DC Geared Motor', authors: 'Sheeba G, Akash S, Arun D, Israel M, Rameshkumar A, Jasmin M' , presentingAuthor: 'Akash S' },
+                    { time: '02:18 PM – 02:31 PM', id: '163', title: 'Development and testing of a paint for passive cooling of buildings', authors: 'Abhinav Sobti' , presentingAuthor: 'Abhinav Sobti' },
+                    { time: '02:31 PM – 02:44 PM', id: '150', title: 'From Vernacular to Appropriate Technology: A Case Study of Sustainable Construction in Vidarbha', authors: 'Pradnyawant Gote, Tarika Dagadkar, Sachin Dagadkar, Anannya Dagadkar' , presentingAuthor: 'Tarika Dagadkar' },
+                    { time: '02:44 PM – 02:57 PM', id: '37', title: 'Adaptive Grid-Attention Encoder: Real-Time Semantic Segmentation for Heterogeneous Floating Debris in Autonomous Water Surface Robots', authors: 'Rohan Shinde, Sai Shinde, Aishwarya Kshirsagar, Vihar Bhaidkar, Omkar Tamke' , presentingAuthor: 'Sai Shinde / Aishwarya Kshirsagar' },
+                    { time: '02:57 PM – 03:10 PM', id: '535', title: 'Multi-Agent System with Knowledge-Grounded Validation for Power Equipment Ledger Maintenance', authors: 'JiangYu Yan, Hong Wang' , presentingAuthor: 'Jiang Yu Yan' },
+                    { time: '03:10 PM – 03:23 PM', id: '277', title: 'Graph Theory-Based Optimal Relay Coordination in Mesh Distribution Networks', authors: 'Aarya Premkumar, Angel TS, Sreelekshmi RS, Anand Kaippallil, Anupam Krishna, Aswin K Raj' , presentingAuthor: 'Aarya Premkumar' },
+                    { time: '03:23 PM – 03:36 PM', id: '697', title: 'AI-Based Smart Traffic Management System Using YOLOv8, ByteTrack, and Multi-Factor Traffic Priority Score (MTPS) for Adaptive Traffic Signal Control', authors: 'Vijayalakshmi T, Taasha Trinita V, Jenifer A, Revathi M', presentingAuthor: 'Vijayalakshmi T' },
                 ],
             },
         ],
@@ -322,13 +322,15 @@ const trackDetailData = {
                 venue: 'Faraday Hall (B 04)',
                 theme: 'Smart Grids, AI & Forecasting',
                 papers: [
-                    { time: '11:00 AM – 11:13 AM', id: '245', title: 'ML-Assisted Predictive Industrial Load Management Using Mixed Integer Linear Programming', authors: 'Gowtham P K, N Mayadevi, Ashok S' },
-                    { time: '11:13 AM – 11:26 AM', id: '414', title: 'Physics-Calibrated Uncertainty-Aware Transformer for Reliable Early Transient Stability Assessment', authors: 'Devadharshini N, Rakshath Raj Y, Shanthi M' },
-                    { time: '11:26 AM – 11:39 AM', id: '448', title: 'ODYSSEY: An AI-Driven Digital Twin Framework for Interactive Marine Ecosystem Simulation and Conservation Awareness', authors: 'Samuel James Billy Graham, Siva Suryakanth M, Jaspin K' },
-                    { time: '11:39 AM – 11:52 AM', id: '507', title: 'Toward Carbon-Neutral AI: An Energy and Carbon Audit of Large Language Model Fine-Tuning on Unified-Memory and Discrete GPUs', authors: 'Aadil Ganie, Saad Ezzini' },
-                    { time: '11:52 AM – 12:05 PM', id: '526', title: 'Peak-Aware Gradient Boosting for Short-Term Electricity Demand Forecasting in Smart Building Portfolios', authors: 'ROSAMMA S' },
-                    { time: '12:05 PM – 12:18 PM', id: '768', title: 'Dynamic Tail-Risk Modelling for Probabilistic Day-Ahead Electricity Price Forecasting in the Indian Power Market', authors: 'Lekshmi B Suresh, Lekshmi Krishna R, Muthukumari S, Rahul Satheesh' },
-                    { time: '12:18 PM – 12:31 PM', id: '767', title: 'Memory Augmented Agentic AI for Explainable Power System Simulation and Decision Support', authors: 'Honoksharathna B, Renkhanayagi A R K, Muthukumari S, Rahul Satheesh' },
+                    { time: '11:00 AM – 11:13 AM', id: '245', title: 'ML-Assisted Predictive Industrial Load Management Using Mixed Integer Linear Programming', authors: 'Gowtham P K, N Mayadevi, Ashok S' , presentingAuthor: 'Gowtham P K' },
+                    { time: '11:13 AM – 11:26 AM', id: '414', title: 'Physics-Calibrated Uncertainty-Aware Transformer for Reliable Early Transient Stability Assessment', authors: 'Devadharshini N, Rakshath Raj Y, Shanthi M' , presentingAuthor: 'Shanthi M' },
+                    { time: '11:26 AM – 11:39 AM', id: '448', title: 'ODYSSEY: An AI-Driven Digital Twin Framework for Interactive Marine Ecosystem Simulation and Conservation Awareness', authors: 'Samuel James Billy Graham, Siva Suryakanth M, Jaspin K' , presentingAuthor: 'Samuel James Billy Graham' },
+                    { time: '11:39 AM – 11:52 AM', id: '507', title: 'Toward Carbon-Neutral AI: An Energy and Carbon Audit of Large Language Model Fine-Tuning on Unified-Memory and Discrete GPUs', authors: 'Aadil Ganie, Saad Ezzini' , presentingAuthor: 'Aadil Ganie' },
+                    { time: '11:52 AM – 12:05 PM', id: '526', title: 'Peak-Aware Gradient Boosting for Short-Term Electricity Demand Forecasting in Smart Building Portfolios', authors: 'ROSAMMA S' , presentingAuthor: 'Rosamma S' },
+                    { time: '12:05 PM – 12:18 PM', id: '768', title: 'Dynamic Tail-Risk Modelling for Probabilistic Day-Ahead Electricity Price Forecasting in the Indian Power Market', authors: 'Lekshmi B Suresh, Lekshmi Krishna R, Muthukumari S, Rahul Satheesh' , presentingAuthor: 'Lekshmi Krishna R' },
+                    { time: '12:18 PM – 12:31 PM', id: '767', title: 'Memory Augmented Agentic AI for Explainable Power System Simulation and Decision Support', authors: 'Honoksharathna B, Renkhanayagi A R K, Muthukumari S, Rahul Satheesh' , presentingAuthor: 'Honoksharathna B' },
+                    { time: '12:31 PM – 12:44 PM', id: '691', title: 'Hybrid Battery–Hydrogen Storage for Curtailment Reduction and Grid Flexibility in a 1.5 GW Saudi PV Plant', authors: 'Mohamed Ghazy, Shafiqur Rehman, Mohamed E. Zayed, Kashif Irshad', presentingAuthor: 'Angel Nizy Simon / Lesin Lama Levan' },
+                    
                 ],
             },
             {
@@ -336,14 +338,14 @@ const trackDetailData = {
                 venue: 'Shannon Hall (B104)',
                 theme: 'Fault Detection, Protection & Grid Security',
                 papers: [
-                    { time: '11:00 AM – 11:13 AM', id: '667', title: 'Evaluation of Thermal Stress Level on Insulation of Power Transformers using Fuzzy Logic Approach', authors: 'AVINASH DEWANGAN' },
-                    { time: '11:13 AM – 11:26 AM', id: '765', title: 'Fault Detection and Classification of a Two-Terminal VSC-HVDC System Using SVM in MATLAB/Simulink', authors: 'ANIRUDH NAIK, Devamsh Dinkar, Naveen Babu D, Arjun Prakash, Haseena A, Biju K, Vinod V' },
-                    { time: '11:26 AM – 11:39 AM', id: '766', title: 'Explainable AI-Based Transmission Line Fault Classification Using Feature Engineering', authors: 'Devana Bala Sathwik, Porupureddy Rahul Sai Sri Praharsha, Muthukumari S, Rahul Satheesh' },
-                    { time: '11:39 AM – 11:52 AM', id: '610', title: 'A Multi-Criteria Analysis Framework for the Siting and Scheduling of UAV Swarm Charging Infrastructure at Forward Operating Bases for DRDO Applications', authors: 'Dr. Deepika Yadav, Dr Ranjit Roy, Prashant Kumar, Tahiti Roy' },
-                    { time: '11:52 AM – 12:05 PM', id: '578', title: 'A Hybrid Detection and ANN-Based Recovery Framework for False Data Injection Attacks with Economic Flexibility Analysis in Power Systems', authors: 'Dr Deepika Yadav, Dr Ranjit Roy, Prashant Kumar, Tahiti Roy' },
-                    { time: '12:05 PM – 12:18 PM', id: '203', title: 'An Auxiliary Filter–Based Approach for DC Series Arc Fault Detection in Module-Level PV Converters', authors: 'Levin Binu' },
-                    { time: '12:18 PM – 12:31 PM', id: '429', title: 'Real-Time Distribution Line Wire Breakage Detection for Sustainable Power Management', authors: 'Narmada Byreddy, Pallavi Mekonda, Srinidhi Adla, Sahithi Sri Tangella' },
-                    { time: '12:31 PM – 12:44 PM', id: '730', title: 'Inter-Turn Short-Circuit Fault Detection using SFRA End-to-End Voltage Transfer Function', authors: 'Pavithra M, Jayabal Rajamohan, Rajesh Rajamani, Kalyanasundaram V' },
+                    { time: '11:00 AM – 11:13 AM', id: '667', title: 'Evaluation of Thermal Stress Level on Insulation of Power Transformers using Fuzzy Logic Approach', authors: 'AVINASH DEWANGAN' , presentingAuthor: 'Avinash Dewangan' },
+                    { time: '11:13 AM – 11:26 AM', id: '765', title: 'Fault Detection and Classification of a Two-Terminal VSC-HVDC System Using SVM in MATLAB/Simulink', authors: 'ANIRUDH NAIK, Devamsh Dinkar, Naveen Babu D, Arjun Prakash, Haseena A, Biju K, Vinod V' , presentingAuthor: 'Biju K' },
+                    { time: '11:26 AM – 11:39 AM', id: '766', title: 'Explainable AI-Based Transmission Line Fault Classification Using Feature Engineering', authors: 'Devana Bala Sathwik, Porupureddy Rahul Sai Sri Praharsha, Muthukumari S, Rahul Satheesh' , presentingAuthor: 'Devana Bala Sathwik' },
+                    { time: '11:39 AM – 11:52 AM', id: '610', title: 'A Multi-Criteria Analysis Framework for the Siting and Scheduling of UAV Swarm Charging Infrastructure at Forward Operating Bases for DRDO Applications', authors: 'Dr. Deepika Yadav, Dr Ranjit Roy, Prashant Kumar, Tahiti Roy' , presentingAuthor: 'Dr. Deepika Yadav' },
+                    { time: '11:52 AM – 12:05 PM', id: '578', title: 'A Hybrid Detection and ANN-Based Recovery Framework for False Data Injection Attacks with Economic Flexibility Analysis in Power Systems', authors: 'Dr Deepika Yadav, Dr Ranjit Roy, Prashant Kumar, Tahiti Roy' , presentingAuthor: 'Dr Deepika Yadav' },
+                    { time: '12:05 PM – 12:18 PM', id: '203', title: 'An Auxiliary Filter–Based Approach for DC Series Arc Fault Detection in Module-Level PV Converters', authors: 'Levin Binu' , presentingAuthor: 'Shreya Ann Jacob' },
+                    { time: '12:18 PM – 12:31 PM', id: '429', title: 'Real-Time Distribution Line Wire Breakage Detection for Sustainable Power Management', authors: 'Narmada Byreddy, Pallavi Mekonda, Srinidhi Adla, Sahithi Sri Tangella' , presentingAuthor: 'Sahithi Sri Tangella' },
+                    { time: '12:31 PM – 12:44 PM', id: '730', title: 'Inter-Turn Short-Circuit Fault Detection using SFRA End-to-End Voltage Transfer Function', authors: 'Pavithra M, Jayabal Rajamohan, Rajesh Rajamani, Kalyanasundaram V' , presentingAuthor: 'Pavithra M' },
                 ],
             },
             {
@@ -351,13 +353,13 @@ const trackDetailData = {
                 venue: 'Aryabhata Hall',
                 theme: 'Drives, Inverters & Grid-Connected Converters',
                 papers: [
-                    { time: '11:00 AM – 11:13 AM', id: '299', title: 'Sensorless BLDC Motor Controller for Electric Vehicle Acoustic Alerting Systems (AVAS) via Direct Digital Synthesis SPWM Injection', authors: 'Vinayak H, Mayadevi N' },
+                    { time: '11:00 AM – 11:13 AM', id: '299', title: 'Sensorless BLDC Motor Controller for Electric Vehicle Acoustic Alerting Systems (AVAS) via Direct Digital Synthesis SPWM Injection', authors: 'Vinayak H, Mayadevi N' , presentingAuthor: 'Vinayak H' },
                     
-                    { time: '11:13 AM – 11:26 AM', id: '696', title: 'PSO-Based Dynamic Power-Reference Optimization for Grid-Connected VSC Under Dynamic Local-Load Conditions', authors: 'Vijay Kumar, Jagan Mohan Raju T' },
-                    { time: '11:26 AM – 11:39 AM', id: '405', title: 'Sensitivity Analysis of Virtual Synchronous Machine (VSM) Control for Grid-Forming Inverters in Varying Grid Strengths', authors: 'Jacintha Dias, Asheesh Dhaneria' },
-                    { time: '11:39 AM – 11:52 AM', id: '408', title: 'PSO-Tuned Flexible Power Point Tracking with Zero-Power Safety Clamping for Low-Voltage Ride-Through in Distributed PV Systems', authors: 'ASHEESH DHANERIA, Anil Kumar, Satish Chetwani, Ashutosh Giri' },
-                    { time: '11:52 AM – 12:05 PM', id: '731', title: 'System Configuration and Parameter Optimization for Low-Voltage Ride-Through in Single-Phase PV Systems', authors: 'ASHEESH DHANERIA, Anil Kumar, Satish Chetwani, Ashutosh Giri' },
-                    { time: '12:05 PM – 12:18 PM', id: '516', title: 'HIL - Based Accelerator Model for Electric Vehicle Motor Control', authors: 'Subash M, Chandra Prakash, Selvajyothi K, Raja B, Sivaselvan B' },
+                    { time: '11:13 AM – 11:26 AM', id: '696', title: 'PSO-Based Dynamic Power-Reference Optimization for Grid-Connected VSC Under Dynamic Local-Load Conditions', authors: 'Vijay Kumar, Jagan Mohan Raju T' , presentingAuthor: 'Vijay Kumar' },
+                    { time: '11:26 AM – 11:39 AM', id: '405', title: 'Sensitivity Analysis of Virtual Synchronous Machine (VSM) Control for Grid-Forming Inverters in Varying Grid Strengths', authors: 'Jacintha Dias, Asheesh Dhaneria' , presentingAuthor: 'Jacintha Dias' },
+                    { time: '11:39 AM – 11:52 AM', id: '408', title: 'PSO-Tuned Flexible Power Point Tracking with Zero-Power Safety Clamping for Low-Voltage Ride-Through in Distributed PV Systems', authors: 'ASHEESH DHANERIA, Anil Kumar, Satish Chetwani, Ashutosh Giri' , presentingAuthor: 'Asheesh Dhaneria' },
+                    { time: '11:52 AM – 12:05 PM', id: '731', title: 'System Configuration and Parameter Optimization for Low-Voltage Ride-Through in Single-Phase PV Systems', authors: 'ASHEESH DHANERIA, Anil Kumar, Satish Chetwani, Ashutosh Giri' , presentingAuthor: 'Asheesh Dhaneria' },
+                    { time: '12:05 PM – 12:18 PM', id: '516', title: 'HIL - Based Accelerator Model for Electric Vehicle Motor Control', authors: 'Subash M, Chandra Prakash, Selvajyothi K, Raja B, Sivaselvan B' , presentingAuthor: 'Subash M' },
                 ],
             },
             {
@@ -365,19 +367,19 @@ const trackDetailData = {
                 venue: 'PG Software Lab (B 308)',
                 theme: 'Online Session II',
                 papers: [
-                    { time: '11:00 AM – 11:13 AM', id: '762', title: 'Performance Enhancement of Solar photovoltaic Arrays under Partial Shading conditions using circular back shift Reconfiguration Technique', authors: 'Prathima H. V., R. Shivarudraswamy, Dr. Praveen Kumar Bonthagorla, M. Ramesh, Pooja Suman, Sahana V' },
-                    { time: '11:13 AM – 11:26 AM', id: '763', title: 'Ginger (Zingiber officinale) Dye-Sensitized Solar Cells: A Literature Review, Comparative Assessment, and COMSOL Multiphysics Voc Simulation', authors: 'Yousef Hazem Ali, Abdel-rahman Hazem Ali, R. Shivarudra Swamy, Dr. Praveen kumar Bonthagorla, Prathima H. V.' },
-                    { time: '11:26 AM – 11:39 AM', id: '394', title: 'Comparative Analysis of Mathematical Models for Solar Photovoltaic Power Prediction', authors: 'Tanuj Rai, Sri. Revathi B, Dr Sheik Mohammed, Ravikumar Pandi V' },
-                    { time: '11:39 AM – 11:52 AM', id: '527', title: 'A Metaheuristic MPPT Control Based ZETA Converter for Solar PV Applications', authors: 'Angel Nazy Simon, Praveen Raj' },
-                    { time: '11:52 AM – 12:05 PM', id: '525', title: 'Optimal Tap Selection and Power Electronic Switching for Online Voltage Regulation in Power Systems', authors: 'Lesin Lama Levan, Praveen Raj' },
-                    { time: '12:05 PM – 12:18 PM', id: '416', title: 'Integrated Forecasting of Solar PV Deployment and End-of-Life Waste in Kerala, India', authors: 'Shoarabh Sharma, Jiya Thakur, Priyanka Kajal, Satvasheel Powar, Atul Dhar' },
-                    { time: '12:18 PM – 12:31 PM', id: '385', title: 'Evaluating the Influence of Rectangular and Circular Coil Geometries for Wireless Power Transfer', authors: 'Karthik Satheesan, Karthik K, Jaish J S, Arafan Muhammed, Nisha G K, Sandhya P' },
-                    { time: '12:31 PM – 12:44 PM', id: '761', title: 'SFO–PSO-Based Energy Management of a Grid-Connected PV–Wind–Battery–Hydrogen Microgrid', authors: 'Preeti Meena' },
-                    { time: '12:44 PM – 12:57 PM', id: '25', title: 'AI-Based Demand Response for a Multi-Story Residential Prosumer using Q-Learning under Real-Time Pricing', authors: 'Naureen Siddiqui' },
-                    { time: '12:57 PM – 01:10 PM', id: '378', title: 'Activation–Optimiser Selection for MLP-Based Smart Meter Anomaly Detection and Theft-Type Classification', authors: 'Adhyan Rajiv Gupta, Sreenu Sreekumar, Rahul Satheesh, Sheik Mohammed Sulthan' },
-                    { time: '01:10 PM – 01:23 PM', id: '402', title: 'CHaRT: A Multi-Criteria Spatial Framework for Climate-Resilient Offshore Wind Siting in U.S. Waters', authors: 'Parvathy Gopikrishna, Peter Enevoldsen' },
-                    { time: '01:23 PM – 01:36 PM', id: '520', title: 'Cognitive Spectrum Sensing and Dynamic Channel Hopping Using AI (CNN-LSTM) for Interference-Aware IoT Communication', authors: 'Hemalatha S, Sashikiran S, Mukeshwaran M, MANIKANDAN J, Manuneethisozhan K, HEMAMALINI V' },
-                    { time: '01:36 PM – 01:49 PM', id: '672', title: 'Genetic Algorithm-Based Multi-Objective Wheel Slip Control for Independent-Wheel-Drive Electric Vehicles', authors: 'Pranjal Barman, Nayan Jyoti Pathak, Honey Brahma, Brian Azzopardi' },
+                    { time: '11:00 AM – 11:13 AM', id: '762', title: 'Performance Enhancement of Solar photovoltaic Arrays under Partial Shading conditions using circular back shift Reconfiguration Technique', authors: 'Prathima H. V., R. Shivarudraswamy, Dr. Praveen Kumar Bonthagorla, M. Ramesh, Pooja Suman, Sahana V' , presentingAuthor: 'Prathima H. V.' },
+                    { time: '11:13 AM – 11:26 AM', id: '763', title: 'Ginger (Zingiber officinale) Dye-Sensitized Solar Cells: A Literature Review, Comparative Assessment, and COMSOL Multiphysics Voc Simulation', authors: 'Yousef Hazem Ali, Abdel-rahman Hazem Ali, R. Shivarudra Swamy, Dr. Praveen kumar Bonthagorla, Prathima H. V.', presentingAuthor: 'Prathima H. V.' },
+                    { time: '11:26 AM – 11:39 AM', id: '394', title: 'Comparative Analysis of Mathematical Models for Solar Photovoltaic Power Prediction', authors: 'Tanuj Rai, Sri. Revathi B, Dr Sheik Mohammed, Ravikumar Pandi V' , presentingAuthor: 'Tanuj Rai' },
+                    { time: '11:39 AM – 11:52 AM', id: '527', title: 'A Metaheuristic MPPT Control Based ZETA Converter for Solar PV Applications', authors: 'Angel Nazy Simon, Praveen Raj' , presentingAuthor: 'Angel Nizy Simon' },
+                    { time: '11:52 AM – 12:05 PM', id: '525', title: 'Optimal Tap Selection and Power Electronic Switching for Online Voltage Regulation in Power Systems', authors: 'Lesin Lama Levan, Praveen Raj' , presentingAuthor: 'Lesin Lama Levan' },
+                    { time: '12:05 PM – 12:18 PM', id: '416', title: 'Integrated Forecasting of Solar PV Deployment and End-of-Life Waste in Kerala, India', authors: 'Shoarabh Sharma, Jiya Thakur, Priyanka Kajal, Satvasheel Powar, Atul Dhar', presentingAuthor: 'Shoarabh Sharma' },
+                    { time: '12:18 PM – 12:31 PM', id: '385', title: 'Evaluating the Influence of Rectangular and Circular Coil Geometries for Wireless Power Transfer', authors: 'Karthik Satheesan, Karthik K, Jaish J S, Arafan Muhammed, Nisha G K, Sandhya P' , presentingAuthor: 'Jaish J S' },
+                    { time: '12:31 PM – 12:44 PM', id: '761', title: 'SFO–PSO-Based Energy Management of a Grid-Connected PV–Wind–Battery–Hydrogen Microgrid', authors: 'Preeti Meena' , presentingAuthor: 'Preeti Meena' },
+                    { time: '12:44 PM – 12:57 PM', id: '25', title: 'AI-Based Demand Response for a Multi-Story Residential Prosumer using Q-Learning under Real-Time Pricing', authors: 'Naureen Siddiqui' , presentingAuthor: 'Naureen Siddiqui' },
+                    { time: '12:57 PM – 01:10 PM', id: '378', title: 'Activation–Optimiser Selection for MLP-Based Smart Meter Anomaly Detection and Theft-Type Classification', authors: 'Adhyan Rajiv Gupta, Sreenu Sreekumar, Rahul Satheesh, Sheik Mohammed Sulthan' , presentingAuthor: 'Adhyan Rajiv Gupta' },
+                    { time: '01:10 PM – 01:23 PM', id: '402', title: 'CHaRT: A Multi-Criteria Spatial Framework for Climate-Resilient Offshore Wind Siting in U.S. Waters', authors: 'Parvathy Gopikrishna, Peter Enevoldsen' , presentingAuthor: 'Parvathy Gopikrishna' },
+                    { time: '01:23 PM – 01:36 PM', id: '520', title: 'Cognitive Spectrum Sensing and Dynamic Channel Hopping Using AI (CNN-LSTM) for Interference-Aware IoT Communication', authors: 'Hemalatha S, Sashikiran S, Mukeshwaran M, MANIKANDAN J, Manuneethisozhan K, HEMAMALINI V' , presentingAuthor: 'To be confirmed' },
+                    { time: '01:36 PM – 01:49 PM', id: '672', title: 'Genetic Algorithm-Based Multi-Objective Wheel Slip Control for Independent-Wheel-Drive Electric Vehicles', authors: 'Pranjal Barman, Nayan Jyoti Pathak, Honey Brahma, Brian Azzopardi' , presentingAuthor: 'Pranjal Barman' },
                 ],
             },
         ],
@@ -893,8 +895,8 @@ const TechnicalProgrammePage = () => {
                             }}>
                                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
                                     {[
-                                        { id: 'all', label: 'All Sessions (10 Tracks)' },
-                                        { id: 'day1', label: 'Day 1: Session A (6 Tracks)' },
+                                        { id: 'all', label: 'All Sessions (11 Tracks)' },
+                                        { id: 'day1', label: 'Day 1: Session A (7 Tracks)' },
                                         { id: 'day2', label: 'Day 2: Session B (4 Tracks)' },
                                     ].map((tab) => {
                                         const isActive = selectedTechnicalDay === tab.id;
@@ -1087,7 +1089,8 @@ const TechnicalProgrammePage = () => {
                                                                 <th style={{ ...headerStyle, width: '160px' }}>Time Slot</th>
                                                                 <th style={{ ...headerStyle, width: '85px', textAlign: 'center' }}>Paper ID</th>
                                                                 <th style={headerStyle}>Paper Title</th>
-                                                                <th style={{ ...headerStyle, width: '300px' }}>Authors</th>
+                                                                <th style={{ ...headerStyle, width: '250px' }}>Authors</th>
+                                                                <th style={{ ...headerStyle, width: '180px' }}>Presenting Author</th>
                                                             </tr>
                                                         </thead>
                                                         <tbody>
@@ -1097,6 +1100,7 @@ const TechnicalProgrammePage = () => {
                                                                     <td style={{ ...cellStyle, textAlign: 'center', fontWeight: '800', color: '#00629b' }}>{paper.id}</td>
                                                                     <td style={{ ...cellStyle, fontWeight: '600', color: '#1e293b', lineHeight: '1.45' }}>{paper.title}</td>
                                                                     <td style={{ ...cellStyle, fontSize: '0.8rem', color: '#475569', lineHeight: '1.45' }}>{paper.authors}</td>
+                                                                    <td style={{ ...cellStyle, fontSize: '0.8rem', fontWeight: '600', color: '#1e293b', lineHeight: '1.45' }}>{paper.presentingAuthor}</td>
                                                                 </tr>
                                                             ))}
                                                         </tbody>
@@ -1247,7 +1251,8 @@ const TechnicalProgrammePage = () => {
                                                                 <th style={{ ...headerStyle, width: '160px' }}>Time Slot</th>
                                                                 <th style={{ ...headerStyle, width: '85px', textAlign: 'center' }}>Paper ID</th>
                                                                 <th style={headerStyle}>Paper Title</th>
-                                                                <th style={{ ...headerStyle, width: '300px' }}>Authors</th>
+                                                                <th style={{ ...headerStyle, width: '250px' }}>Authors</th>
+                                                                <th style={{ ...headerStyle, width: '180px' }}>Presenting Author</th>
                                                             </tr>
                                                         </thead>
                                                         <tbody>
@@ -1257,6 +1262,7 @@ const TechnicalProgrammePage = () => {
                                                                     <td style={{ ...cellStyle, textAlign: 'center', fontWeight: '800', color: '#00629b' }}>{paper.id}</td>
                                                                     <td style={{ ...cellStyle, fontWeight: '600', color: '#1e293b', lineHeight: '1.45' }}>{paper.title}</td>
                                                                     <td style={{ ...cellStyle, fontSize: '0.8rem', color: '#475569', lineHeight: '1.45' }}>{paper.authors}</td>
+                                                                    <td style={{ ...cellStyle, fontSize: '0.8rem', fontWeight: '600', color: '#1e293b', lineHeight: '1.45' }}>{paper.presentingAuthor}</td>
                                                                 </tr>
                                                             ))}
                                                         </tbody>
